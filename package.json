@@ -1,0 +1,17 @@
+{
+  "name": "yt-automation-discord-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord-controlled automatic YouTube Shorts scheduler",
+  "main": "src/index.js",
+  "scripts": {"start":"node src/index.js", "register":"node src/register-commands.js"},
+  "engines": {"node": ">=20"},
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^16.6.1",
+    "openai": "^5.12.2",
+    "better-sqlite3": "^12.2.0",
+    "googleapis": "^159.0.0",
+    "node-cron": "^4.2.1"
+  }
+}
